@@ -1,13 +1,5 @@
-package com.jifeng.gmstoggle;
+package com.jifeng.gmstoggle
 
-import android.app.Application;
+import android.app.Application
 
-import com.google.android.material.color.DynamicColors;
-
-public class GmsApp extends Application {
-    @Override
-    public void onCreate() {
-        super.onCreate();
-        DynamicColors.applyToActivitiesIfAvailable(this);
-    }
-}
+class GmsApp : Application()
