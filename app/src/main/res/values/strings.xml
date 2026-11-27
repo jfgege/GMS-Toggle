@@ -14,7 +14,7 @@
     <string name="tile_title">添加磁贴</string>
     <string name="tile_description">将GMS快捷开关添加到控制中心，一键前往设置页</string>
     <string name="tile_step_title">操作步骤</string>
-    <string name="tile_step_body">下拉打开控制中心 → 点击编辑 → 找到"GMS"磁贴 → 添加到控制中心</string>
+    <string name="tile_step_body">1.下拉打开控制中心\n2.点击编辑\n3.找到"GMS"磁贴\n4.添加到控制中心</string>
     <string name="tile_component">com.miui.securitycenter\ncom.miui.googlebase.ui.GmsCoreSettings</string>
 
     <string name="about_version">1.0.0</string>
