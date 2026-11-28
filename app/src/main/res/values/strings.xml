@@ -17,7 +17,7 @@
     <string name="tile_step_body">1.下拉打开控制中心\n2.点击编辑\n3.找到"GMS"磁贴\n4.添加到控制中心</string>
     <string name="tile_component">com.miui.securitycenter\ncom.miui.googlebase.ui.GmsCoreSettings</string>
 
-    <string name="about_version">1.0.0</string>
+    <string name="about_version">1.1.0</string>
     <string name="about_description">无需特殊权限，一键跳转 HyperOS 系统GMS设置页</string>
     <string name="about_notice_title">声明</string>
     <string name="about_notice_body">本应用仅为小米 HyperOS GMS 设置页面的快捷入口，不修改任何系统设置，目标组件由系统提供</string>
